@@ -9,7 +9,7 @@
     "alertifyjs": "^1.13.1",
     "axios": "^1.12.0",
     "bootstrap": "^5.0.0",
-    "i18next": "^19.7.0",
+    "i18next": "^27.2.17",
     "jquery": "^3.5.1",
     "moment": "^2.29.0",
     "node-sass": "^9.0.0",
